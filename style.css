@@ -1,0 +1,484 @@
+:root {
+  --cream: #f8f1e7;
+  --light-cream: #fffaf2;
+  --brown: #80634b;
+  --dark-brown: #493629;
+  --light-brown: #c6a987;
+  --muted: #806f60;
+  --border: #e4d4c1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--dark-brown);
+  font: 16px/1.7 'DM Sans', sans-serif;
+}
+
+.container {
+  width: min(1100px, 88%);
+  margin: auto;
+}
+
+/* HERO */
+.hero {
+  min-height: 690px;
+  position: relative;
+  color: white;
+  background:
+    linear-gradient(90deg, #493629ed, #493629b8 58%, #49362955),
+    url('https://cdn.tatlerasia.com/asiatatler/i/ph/2021/02/23131334-gettyimages-77928067_cover_1024x680.jpg')
+    center/cover;
+}
+
+.nav {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ffffff40;
+}
+
+.logo {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.logo span {
+  color: #e4c9a6;
+}
+
+.links {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  font-size: .85rem;
+}
+
+.links a:hover {
+  color: #e4c9a6;
+}
+
+.hero-content {
+  padding: 100px 0 60px;
+}
+
+.eyebrow {
+  color: var(--brown);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .19em;
+}
+
+.hero .eyebrow {
+  color: #e4c9a6;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+h1 {
+  font-size: clamp(3.2rem, 8vw, 6.5rem);
+  line-height: 1;
+  margin: 18px 0;
+  letter-spacing: -.04em;
+}
+
+h1 span {
+  color: #e4c9a6;
+}
+
+.hero-content > p:not(.eyebrow) {
+  max-width: 540px;
+  color: #f0e7dc;
+}
+
+.btn {
+  display: inline-block;
+  margin: 18px 0 35px;
+  padding: 12px 20px;
+  background: #e4c9a6;
+  color: var(--dark-brown);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.hero-content small {
+  display: block;
+  letter-spacing: .16em;
+  color: #e9dfd3;
+}
+
+.hero-credit {
+  position: absolute;
+  right: 6%;
+  bottom: 8px;
+  font-size: .75rem;
+}
+
+.hero-credit a {
+  color: #e4c9a6;
+}
+
+/* GENERAL SECTIONS */
+.section {
+  padding: 85px 0;
+}
+
+.section h2,
+.reading h2,
+.legacy h2 {
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  line-height: 1.1;
+  color: var(--dark-brown);
+  margin: 8px 0 24px;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1.5fr .8fr;
+  gap: 55px;
+  align-items: start;
+}
+
+.lead {
+  font-size: 1.15rem;
+  color: var(--dark-brown);
+}
+
+p {
+  color: var(--muted);
+}
+
+figure {
+  margin: 25px 0;
+}
+
+figure img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+figcaption,
+.note {
+  font-size: .76rem;
+  color: var(--muted);
+}
+
+a {
+  color: var(--brown);
+}
+
+/* FACT BOX */
+.fact {
+  background: var(--light-cream);
+  padding: 25px;
+  border-top: 4px solid var(--light-brown);
+}
+
+.fact h3 {
+  font-size: 1.7rem;
+  color: var(--dark-brown);
+  margin: 10px 0 0;
+}
+
+.fact p {
+  margin: 0 0 12px;
+}
+
+.fact img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  margin-top: 15px;
+}
+
+/* TIMELINE */
+.dark {
+  background: #e9ddcd;
+  color: var(--dark-brown);
+}
+
+.dark h2 {
+  color: var(--dark-brown);
+  font-size: clamp(2.3rem, 5vw, 3.8rem);
+  margin: 8px 0;
+}
+
+.dark .muted {
+  color: var(--muted);
+}
+
+.timeline {
+  margin-top: 35px;
+  border-left: 1px solid var(--light-brown);
+}
+
+.timeline article {
+  display: grid;
+  grid-template-columns: minmax(220px, .8fr) 1.2fr;
+  gap: 30px;
+  padding: 0 0 40px 28px;
+  position: relative;
+}
+
+.timeline article:before {
+  content: '';
+  position: absolute;
+  left: -6px;
+  top: 8px;
+  width: 11px;
+  height: 11px;
+  background: var(--brown);
+  border-radius: 50%;
+}
+
+.timeline img {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+}
+
+.timeline small {
+  color: var(--brown);
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+
+.timeline h3 {
+  font-size: 1.4rem;
+  margin: 5px 0;
+  color: var(--dark-brown);
+}
+
+.timeline p {
+  color: #705d4d;
+  margin: 0 0 8px;
+}
+
+.timeline a {
+  color: var(--brown);
+  font-size: .82rem;
+}
+
+/* SYMBOL CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.cards article {
+  background: var(--light-cream);
+  box-shadow: 0 8px 25px #49362912;
+}
+
+.cards img {
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+}
+
+.cards article div {
+  padding: 18px;
+}
+
+.cards h3 {
+  color: var(--dark-brown);
+  margin: 0;
+}
+
+.cards p {
+  font-size: .9rem;
+}
+
+.cards a {
+  font-size: .82rem;
+}
+
+/* LEGACY */
+.legacy {
+  background: #e9ddcd;
+}
+
+.legacy-pics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.legacy-pics img {
+  height: 220px;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.gallery figure {
+  margin: 0;
+  background: var(--light-cream);
+  padding: 8px;
+  box-shadow: 0 8px 22px #49362912;
+}
+
+.gallery img {
+  height: 205px;
+}
+
+.gallery figcaption {
+  padding: 8px 2px;
+}
+
+/* REFERENCES */
+.reading {
+  background: #efe5d7;
+}
+
+.reading-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.reading-grid article {
+  padding: 23px;
+  background: var(--light-cream);
+  border-top: 3px solid var(--light-brown);
+}
+
+.reading-grid small {
+  color: var(--brown);
+  font-weight: 700;
+  letter-spacing: .12em;
+  font-size: .65rem;
+}
+
+.reading-grid h3 {
+  font-size: 1.25rem;
+  line-height: 1.25;
+  color: var(--dark-brown);
+}
+
+.reading-grid p {
+  font-size: .88rem;
+}
+
+.reading-grid a {
+  font-size: .82rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+  background: #493629;
+  color: #f0e7dc;
+  padding: 32px 0;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.footer p {
+  font-size: .78rem;
+  margin: 5px 0;
+  color: #e2d3c3;
+}
+
+/* TABLET AND MOBILE */
+@media (max-width: 760px) {
+  .nav {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding: 16px 0;
+    gap: 12px;
+  }
+
+  .links {
+    gap: 12px;
+  }
+
+  .hero-content {
+    padding-top: 75px;
+  }
+
+  .two-col {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .timeline article {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .timeline img {
+    height: 210px;
+  }
+
+  .cards,
+  .reading-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .section {
+    padding: 65px 0;
+  }
+
+  .footer {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .cards,
+  .reading-grid,
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery img {
+    height: 230px;
+  }
+
+  .hero {
+    min-height: 650px;
+  }
+
+  .hero-content h1 {
+    font-size: 3.3rem;
+  }
+
+  .legacy-pics img {
+    height: 170px;
+  }
+}
